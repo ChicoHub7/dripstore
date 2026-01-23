@@ -1,0 +1,21 @@
+#login-body {
+    background-color: #babbf3;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+}
+
+#login-form {
+    background-color: white;
+    width: 30vw;
+    height: 70vh;
+    border-radius: 5px;
+}
+#div-tenis {
+    width: 40vw;
+    display: flex;
+}
+#div-tenis img{
+    width: 20vw;
+    height: 70vh;
+}
